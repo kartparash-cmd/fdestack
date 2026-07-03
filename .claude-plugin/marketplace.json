@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "fdestack",
+  "version": "0.1.0",
+  "description": "fdestack — the forward-deployed engineering workflow for Claude Code",
+  "owner": {
+    "name": "Kayden Drew"
+  },
+  "plugins": [
+    {
+      "name": "fdestack",
+      "source": "./",
+      "description": "Six skills that run a customer engagement end to end: discovery, scope, poc, ship, operate, mock.",
+      "category": "productivity"
+    }
+  ]
+}

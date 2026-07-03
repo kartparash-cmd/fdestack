@@ -1,0 +1,24 @@
+{
+  "name": "fdestack",
+  "version": "0.1.0",
+  "description": "The forward-deployed engineering workflow as six Claude Code skills — discovery, scope, poc, ship, operate, mock. Git-backed engagements, judgment-graded artifacts.",
+  "author": {
+    "name": "Kayden Drew"
+  },
+  "homepage": "https://github.com/kartparash-cmd/fdestack",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kartparash-cmd/fdestack.git"
+  },
+  "license": "MIT",
+  "keywords": [
+    "forward-deployed",
+    "fde",
+    "consulting",
+    "discovery",
+    "scoping",
+    "customer-engagement",
+    "agentic",
+    "solutions-engineering"
+  ]
+}

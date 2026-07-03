@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# Create the fdestack ops repo — where engagement data lives (NOT in the plugin).
+set -euo pipefail
+OPS="${1:-$HOME/fde-ops}"
+if [ -d "$OPS/.git" ]; then echo "ops repo already exists: $OPS"; exit 0; fi
+mkdir -p "$OPS"/{customers,practice}
+cd "$OPS"
+git init -q
+printf '# fde-ops\n\nEngagement data for fdestack. One dir per engagement under customers/ (real) or practice/ (simulated).\nThe git history IS the engagement history.\n\nPrivate by default — this repo holds customer context. Do not publish.\n' > README.md
+printf 'customers/*/poc/.venv/\ncustomers/*/ship/.venv/\n*.log\n.DS_Store\n' > .gitignore
+: > learnings.jsonl
+: > scores.jsonl
+git add -A && git commit -qm "init fde-ops"
+echo "ops repo ready: $OPS"
+echo "set FDE_OPS=$OPS in your shell profile if not using the default location"
